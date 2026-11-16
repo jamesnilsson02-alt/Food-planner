@@ -1,5 +1,5 @@
 {
-  "week": "2026-11-09",
+  "week": "2026-11-16",
   "strategy": {
     "primary_store": "willys",
     "split": false,
@@ -8,36 +8,114 @@
   },
   "meals": [
     {
-      "name": "Ugnsrostade kycklingklubbor med vitlök och rosmarin",
-      "description": "Saftiga kycklingklubbor ugnsrostade med vitlök, rosmarin och olivolja. Serveras med ris och röd spetspaprika.",
-      "protein_g_per_serving": 38,
+      "name": "Nötfärsgratäng med pasta och tomatsås",
+      "description": "Klassisk köttfärsgratäng med svensk nötfärs, finkrossade tomater och riven ost. Mättande och enkel att meal-prepa i stor ugnsform.",
+      "protein_g_per_serving": 45,
       "servings": 5,
       "instructions": [
-        "Sätt ugnen på 220°C.",
-        "Gnid in kycklingklubborna med olivolja, vitlök, rosmarin, salt och peppar.",
-        "Lägg på plåt och rosta i 40–45 min tills gyllenbruna.",
-        "Skiva paprika och stek i panna 5 min med lite olja och salt.",
-        "Koka ris enligt förpackning.",
-        "Fördela i matlådor: 2 klubbor + ris + paprika per portion."
+        "Koka 500g pasta enligt förpackning, häll av och lägg i ugnsform.",
+        "Bryn nötfärsen i stekpanna med hackad lök, salt, peppar och vitlök.",
+        "Tillsätt finkrossade tomater och låt puttra 10 min på medelvärme.",
+        "Häll tomatköttsåsen över pastan i formen och blanda.",
+        "Strö riven ost generöst över ytan.",
+        "Grädda i 200°C i 20 min tills osten fått färg."
       ],
       "ingredients": [
         {
-          "name": "Kycklingklubbor",
-          "amount": "1 förp (~1 kg)",
+          "name": "Svensk nötfärs",
+          "amount": "800g",
           "store": "willys",
-          "price_sek": 55.9,
-          "origin_flag": "⚠️ Ursprung okänt"
+          "price_sek": 78.9,
+          "origin_flag": "🇸🇪"
         },
         {
-          "name": "Röd spetspaprika 200g",
+          "name": "Finkrossade tomater 3-pack",
+          "amount": "1 förp (3x400g)",
+          "store": "willys",
+          "price_sek": 29.9,
+          "origin_flag": null
+        },
+        {
+          "name": "Riven ost",
           "amount": "1 förp",
           "store": "willys",
           "price_sek": 19.9,
           "origin_flag": null
         },
         {
-          "name": "Olivolja",
+          "name": "Ekologisk pasta",
+          "amount": "500g",
+          "store": "willys",
+          "price_sek": 16.5,
+          "origin_flag": null
+        },
+        {
+          "name": "Ekologisk gul & röd lök 500-600g",
+          "amount": "1 förp",
+          "store": "willys",
+          "price_sek": 19.9,
+          "origin_flag": null
+        },
+        {
+          "name": "Vitlök",
+          "amount": "3 klyftor",
+          "store": "pantry",
+          "price_sek": null,
+          "origin_flag": null
+        },
+        {
+          "name": "Salt och peppar",
+          "amount": "efter smak",
+          "store": "pantry",
+          "price_sek": null,
+          "origin_flag": null
+        }
+      ]
+    },
+    {
+      "name": "Ugnsrostade kycklingdelar med potatis och morötter",
+      "description": "Saftiga kycklingdelar ugnsrostade tillsammans med potatis och ekologiska morötter. Enkel helrätt som sköter sig själv i ugnen.",
+      "protein_g_per_serving": 42,
+      "servings": 4,
+      "instructions": [
+        "Dela potatis och morötter i grova bitar, lägg i ugnsform.",
+        "Ringla olja över grönsakerna, salta och peppra ordentligt.",
+        "Lägg kycklingdelarna ovanpå grönsakerna i formen.",
+        "Krydda kycklingen med paprikapulver, vitlök, salt och peppar.",
+        "Rosta i 200°C i 45–50 min tills kyckling är genomstekt."
+      ],
+      "ingredients": [
+        {
+          "name": "Kycklingdelar",
+          "amount": "2 förp (ca 1,6 kg)",
+          "store": "willys",
+          "price_sek": 79.8,
+          "origin_flag": "⚠️ Ursprung okänt"
+        },
+        {
+          "name": "Potatis 900g",
+          "amount": "1 förp (900g)",
+          "store": "willys",
+          "price_sek": 16.9,
+          "origin_flag": null
+        },
+        {
+          "name": "Ekologiska morötter 1kg",
+          "amount": "500g",
+          "store": "willys",
+          "price_sek": 19.9,
+          "origin_flag": null
+        },
+        {
+          "name": "Raps & olivolja",
           "amount": "3 msk",
+          "store": "willys",
+          "price_sek": 39.9,
+          "origin_flag": null
+        },
+        {
+          "name": "Paprikapulver",
+          "amount": "2 tsk",
           "store": "pantry",
           "price_sek": null,
           "origin_flag": null
@@ -50,22 +128,8 @@
           "origin_flag": null
         },
         {
-          "name": "Torkad rosmarin",
-          "amount": "2 tsk",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
           "name": "Salt och peppar",
           "amount": "efter smak",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Ris",
-          "amount": "5 dl",
           "store": "pantry",
           "price_sek": null,
           "origin_flag": null
@@ -73,117 +137,58 @@
       ]
     },
     {
-      "name": "Blandfärsbiffar med champinjoner och gräddssås",
-      "description": "Klassiska köttbiffar av blandfärs stekta i panna, toppade med champinjonsås på laktosfri matgrädde. Serveras med pasta.",
-      "protein_g_per_serving": 42,
+      "name": "Nötfärssoppa med kikärter och purjolök",
+      "description": "Proteinrik och värmande gryta med svensk nötfärs, ekologiska kikärter och purjolök. Perfekt att frysa i portioner.",
+      "protein_g_per_serving": 38,
       "servings": 5,
       "instructions": [
-        "Blanda blandfärs med ägg, salt, peppar och lite lök. Forma 10 biffar.",
-        "Stek biffarna i olja, ca 4 min per sida. Lyft ur.",
-        "Skiva champinjoner och stek gyllenbruna i samma panna.",
-        "Häll i matgrädde, en skvätt soja och låt koka ihop 3 min.",
-        "Koka pasta enligt förpackning.",
-        "Fördela biffar, sås och pasta i matlådor."
+        "Bryn nötfärsen med hackad lök och vitlök i en stor gryta.",
+        "Skiva purjolöken och fräs med i 2–3 min.",
+        "Tillsätt buljongtärningar, finkrossade tomater och 1 liter vatten.",
+        "Skölj och häll i ekologiska kikärter.",
+        "Låt soppan koka på medelvärme i 20 min, smaka av med kryddor."
       ],
       "ingredients": [
         {
-          "name": "Blandfärs",
-          "amount": "1 förp (~800 g)",
+          "name": "Svensk nötfärs",
+          "amount": "800g",
           "store": "willys",
-          "price_sek": 92.9,
-          "origin_flag": "⚠️ Ursprung okänt"
+          "price_sek": 78.9,
+          "origin_flag": "🇸🇪"
         },
         {
-          "name": "Champinjoner 250g",
+          "name": "Ekologiska kikärter",
+          "amount": "2 burkar",
+          "store": "willys",
+          "price_sek": 23.8,
+          "origin_flag": null
+        },
+        {
+          "name": "Purjolök",
           "amount": "1 förp",
           "store": "willys",
-          "price_sek": 16.9,
+          "price_sek": 24.9,
           "origin_flag": null
         },
         {
-          "name": "Laktosfri matgrädde",
-          "amount": "1 förp (2 dl)",
+          "name": "Ekologiska buljongtärningar 6-pack",
+          "amount": "1 förp",
           "store": "willys",
-          "price_sek": 22.9,
+          "price_sek": 10.9,
           "origin_flag": null
         },
         {
-          "name": "Ägg",
-          "amount": "2 st",
+          "name": "Finkrossade tomater",
+          "amount": "400g (ingår i 3-pack)",
           "store": "pantry",
           "price_sek": null,
           "origin_flag": null
         },
         {
           "name": "Lök",
-          "amount": "1 st",
+          "amount": "1 stor",
           "store": "pantry",
           "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Soja",
-          "amount": "1 msk",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Salt och peppar",
-          "amount": "efter smak",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Pasta",
-          "amount": "500 g",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Matolja",
-          "amount": "2 msk",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        }
-      ]
-    },
-    {
-      "name": "Ugnsrostad lax med finkrossade tomater och bönor",
-      "description": "Laxfiléer ugnsrostade och serverade med en enkel tomat- och böngryta smaksatt med vitlök och örter. Mättande och proteintät.",
-      "protein_g_per_serving": 45,
-      "servings": 4,
-      "instructions": [
-        "Sätt ugnen på 200°C. Krydda laxfiléerna med salt, peppar och lite olivolja.",
-        "Rosta lax i ugnen ca 15–18 min.",
-        "Fräs vitlök i olja i en kastrull, häll i krossade tomater.",
-        "Skölj och häll i ekologiska bönor, krydda med oregano, salt och peppar.",
-        "Låt puttra 10 min på medelvärme.",
-        "Lägg lax och böngryta i matlådor."
-      ],
-      "ingredients": [
-        {
-          "name": "Laxfilé 4-pack",
-          "amount": "1 förp",
-          "store": "willys",
-          "price_sek": 93.9,
-          "origin_flag": null
-        },
-        {
-          "name": "Finkrossade tomater 3-pack",
-          "amount": "1 förp",
-          "store": "willys",
-          "price_sek": 29.9,
-          "origin_flag": null
-        },
-        {
-          "name": "Ekologiska bönor, kikärter, linser",
-          "amount": "2 förp",
-          "store": "willys",
-          "price_sek": 25.8,
           "origin_flag": null
         },
         {
@@ -194,21 +199,7 @@
           "origin_flag": null
         },
         {
-          "name": "Olivolja",
-          "amount": "2 msk",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Torkad oregano",
-          "amount": "1 tsk",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Salt och peppar",
+          "name": "Salt, peppar, spiskummin",
           "amount": "efter smak",
           "store": "pantry",
           "price_sek": null,
@@ -217,64 +208,64 @@
       ]
     },
     {
-      "name": "Äggmuffins med kassler och skyr",
-      "description": "Proteinrika äggmuffins bakade med kassler och ost – perfekta som frukost eller mellanmål hela veckan. Serveras med ekologisk skyr.",
-      "protein_g_per_serving": 35,
-      "servings": 5,
+      "name": "Kycklinggryta med chorizo och broccoli",
+      "description": "Smakrik gryta med kycklinggrillkorv, chorizo och broccoli i krämig tomatsås. Serveras med ris och ger hög protein per portion.",
+      "protein_g_per_serving": 40,
+      "servings": 4,
       "instructions": [
-        "Sätt ugnen på 180°C. Smörj en muffinsform med olja.",
-        "Skär kassler i småbitar och fördela i formarna.",
-        "Vispa 10 ägg med salt, peppar och lite mjölk.",
-        "Häll äggsmeten över kasslern, toppa med riven Gouda.",
-        "Grädda 18–20 min tills äggmuffinsen stelnat.",
-        "Servera med en klick ekologisk skyr per portion."
+        "Skiva kycklinggrillkorv och chorizo, bryn i gryta med lite olja.",
+        "Dela broccoli i buketter och fräs med i 3 min.",
+        "Häll i finkrossade tomater och 2 dl vatten, rör om.",
+        "Tillsätt kryddor efter smak (paprika, cayenne, vitlök).",
+        "Låt puttra 15 min på låg värme tills såsen tjocknat.",
+        "Servera med kokt ris."
       ],
       "ingredients": [
         {
-          "name": "Ägg 10-pack",
-          "amount": "1 förp",
+          "name": "Kycklinggrillkorv",
+          "amount": "2 förp",
           "store": "willys",
-          "price_sek": 37.9,
-          "origin_flag": null
-        },
-        {
-          "name": "Kassler",
-          "amount": "1 förp (~400 g)",
-          "store": "willys",
-          "price_sek": 84.9,
+          "price_sek": 39.8,
           "origin_flag": "⚠️ Ursprung okänt"
         },
         {
-          "name": "Gouda",
+          "name": "Chorizo, cabanossy",
           "amount": "1 förp",
           "store": "willys",
-          "price_sek": 69.9,
+          "price_sek": 39.9,
           "origin_flag": null
         },
         {
-          "name": "Ekologisk skyr",
-          "amount": "1 förp",
+          "name": "Broccoli 250g",
+          "amount": "2 förp (500g)",
           "store": "willys",
-          "price_sek": 19.9,
+          "price_sek": 29.8,
           "origin_flag": null
         },
         {
-          "name": "Mjölk",
-          "amount": "0,5 dl",
+          "name": "Finkrossade tomater",
+          "amount": "400g (ingår i 3-pack)",
           "store": "pantry",
           "price_sek": null,
           "origin_flag": null
         },
         {
-          "name": "Salt och peppar",
+          "name": "Ris",
+          "amount": "400g",
+          "store": "pantry",
+          "price_sek": null,
+          "origin_flag": null
+        },
+        {
+          "name": "Matolja",
+          "amount": "1 msk",
+          "store": "pantry",
+          "price_sek": null,
+          "origin_flag": null
+        },
+        {
+          "name": "Paprikapulver, cayenne, vitlök",
           "amount": "efter smak",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Matolja (till formen)",
-          "amount": "lite",
           "store": "pantry",
           "price_sek": null,
           "origin_flag": null
@@ -285,45 +276,31 @@
   "shopping_list": {
     "offer_items": [
       {
-        "name": "Kycklingklubbor",
-        "amount": "1 förp (~1 kg)",
+        "name": "Svensk nötfärs",
+        "amount": "2x 400g = 800g (x2 recept = 1,6 kg totalt)",
         "store": "willys",
-        "price_sek": 55.9,
+        "price_sek": 157.8,
         "checked": false
       },
       {
-        "name": "Röd spetspaprika 200g",
+        "name": "Kycklingdelar",
+        "amount": "2 förp",
+        "store": "willys",
+        "price_sek": 79.8,
+        "checked": false
+      },
+      {
+        "name": "Kycklinggrillkorv",
+        "amount": "2 förp",
+        "store": "willys",
+        "price_sek": 39.8,
+        "checked": false
+      },
+      {
+        "name": "Chorizo, cabanossy",
         "amount": "1 förp",
         "store": "willys",
-        "price_sek": 19.9,
-        "checked": false
-      },
-      {
-        "name": "Blandfärs",
-        "amount": "1 förp (~800 g)",
-        "store": "willys",
-        "price_sek": 92.9,
-        "checked": false
-      },
-      {
-        "name": "Champinjoner 250g",
-        "amount": "1 förp",
-        "store": "willys",
-        "price_sek": 16.9,
-        "checked": false
-      },
-      {
-        "name": "Laktosfri matgrädde",
-        "amount": "1 förp",
-        "store": "willys",
-        "price_sek": 22.9,
-        "checked": false
-      },
-      {
-        "name": "Laxfilé 4-pack",
-        "amount": "1 förp",
-        "store": "willys",
-        "price_sek": 93.9,
+        "price_sek": 39.9,
         "checked": false
       },
       {
@@ -334,100 +311,130 @@
         "checked": false
       },
       {
-        "name": "Ekologiska bönor, kikärter, linser",
-        "amount": "2 förp",
-        "store": "willys",
-        "price_sek": 25.8,
-        "checked": false
-      },
-      {
-        "name": "Ägg 10-pack",
-        "amount": "1 förp",
-        "store": "willys",
-        "price_sek": 37.9,
-        "checked": false
-      },
-      {
-        "name": "Kassler",
-        "amount": "1 förp (~400 g)",
-        "store": "willys",
-        "price_sek": 84.9,
-        "checked": false
-      },
-      {
-        "name": "Gouda",
-        "amount": "1 förp",
-        "store": "willys",
-        "price_sek": 69.9,
-        "checked": false
-      },
-      {
-        "name": "Ekologisk skyr",
+        "name": "Riven ost",
         "amount": "1 förp",
         "store": "willys",
         "price_sek": 19.9,
+        "checked": false
+      },
+      {
+        "name": "Ekologisk pasta",
+        "amount": "500g",
+        "store": "willys",
+        "price_sek": 16.5,
+        "checked": false
+      },
+      {
+        "name": "Ekologisk gul & röd lök 500-600g",
+        "amount": "1 förp",
+        "store": "willys",
+        "price_sek": 19.9,
+        "checked": false
+      },
+      {
+        "name": "Potatis 900g",
+        "amount": "1 förp",
+        "store": "willys",
+        "price_sek": 16.9,
+        "checked": false
+      },
+      {
+        "name": "Ekologiska morötter 1kg",
+        "amount": "1 förp",
+        "store": "willys",
+        "price_sek": 19.9,
+        "checked": false
+      },
+      {
+        "name": "Raps & olivolja",
+        "amount": "1 förp",
+        "store": "willys",
+        "price_sek": 39.9,
+        "checked": false
+      },
+      {
+        "name": "Ekologiska kikärter",
+        "amount": "2 burkar",
+        "store": "willys",
+        "price_sek": 23.8,
+        "checked": false
+      },
+      {
+        "name": "Purjolök",
+        "amount": "1 förp",
+        "store": "willys",
+        "price_sek": 24.9,
+        "checked": false
+      },
+      {
+        "name": "Ekologiska buljongtärningar 6-pack",
+        "amount": "1 förp",
+        "store": "willys",
+        "price_sek": 10.9,
+        "checked": false
+      },
+      {
+        "name": "Broccoli 250g",
+        "amount": "2 förp",
+        "store": "willys",
+        "price_sek": 29.8,
         "checked": false
       }
     ],
     "pantry_items": [
       {
-        "name": "Ris",
-        "amount": "5 dl",
-        "checked": false
-      },
-      {
-        "name": "Pasta",
-        "amount": "500 g",
-        "checked": false
-      },
-      {
-        "name": "Olivolja",
-        "amount": "5 msk",
-        "checked": false
-      },
-      {
-        "name": "Matolja",
-        "amount": "4 msk",
-        "checked": false
-      },
-      {
         "name": "Vitlök",
-        "amount": "7 klyftor",
+        "amount": "1 huvud",
         "checked": false
       },
       {
-        "name": "Lök",
-        "amount": "1 st",
+        "name": "Salt",
+        "amount": "efter behov",
         "checked": false
       },
       {
-        "name": "Torkad rosmarin",
-        "amount": "2 tsk",
+        "name": "Svartpeppar",
+        "amount": "efter behov",
         "checked": false
       },
       {
-        "name": "Torkad oregano",
+        "name": "Paprikapulver",
+        "amount": "1 förp",
+        "checked": false
+      },
+      {
+        "name": "Cayennepeppar",
+        "amount": "1 krm",
+        "checked": false
+      },
+      {
+        "name": "Spiskummin",
         "amount": "1 tsk",
         "checked": false
       },
       {
-        "name": "Soja",
-        "amount": "1 msk",
+        "name": "Lök (extra)",
+        "amount": "2 st",
         "checked": false
       },
       {
-        "name": "Mjölk",
-        "amount": "0,5 dl",
+        "name": "Ris",
+        "amount": "400g",
         "checked": false
       },
       {
-        "name": "Salt och peppar",
-        "amount": "efter smak",
+        "name": "Matolja (neutral)",
+        "amount": "2 msk",
+        "checked": false
+      },
+      {
+        "name": "Finkrossade tomater (från 3-pack, används i flera recept)",
+        "amount": "2x 400g",
         "checked": false
       }
     ]
   },
-  "total_cost_sek": 569.7,
-  "estimated_protein_g_week": 1120,
-  "notes": "⚠️ Kycklingklubborna och Kasslern saknar ursprungsangivelse i butikens erbjudandedata – kontrollera förpackningens ursprungsmärkning i butik. Välj enbart om märkt med Sverige/Svensk. Blandfärsen saknar också ursprungsangivelse – kontrollera att den innehåller svenskt nöt- och fläskkött. Vid tveksamhet: ersätt med extra ägg, skyr eller bönor som alltid är säkra proteinkällor. Ekologiska bönor à 12,90 kr styck × 2 = 25,80 kr."
+  "total_cost_sek": 569.6,
+  "estimated_protein_g_week": 820,
+  "notes": "⚠️ Kycklingdelar och Kycklinggrillkorv saknar ursprungsangivelse i butikens data – kontrollera förpackningen att det är svenskt ursprung. Alternativ om ursprung ej kan verifieras: ersätt kycklingdelarna med ägg (6-pack) och kvarg som proteinkälla, eller välj Färsk kycklingbröstfilé (125 kr, märkt svensk) istället. Nötfärsen är explicit märkt som svensk. Finkrossade tomater 3-pack används i tre av fyra recept – ekonomiskt och praktiskt. Total kostnad för extraprisvaror: ca 570 kr, klart under 625 kr-gränsen."
 }
