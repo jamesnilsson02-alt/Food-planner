@@ -1,5 +1,5 @@
 {
-  "week": "2026-12-07",
+  "week": "2026-12-15",
   "strategy": {
     "primary_store": "willys",
     "split": false,
@@ -8,110 +8,31 @@
   },
   "meals": [
     {
-      "name": "Högrevgryta med rosmarin och rotfrukter",
-      "description": "Klassisk långkokt gryta på högrev med morötter och potatis. Mör, smakrik och perfekt att portionera upp för hela veckan.",
+      "name": "Köttfärssås med pasta",
+      "description": "Klassisk bolognese-inspirerad köttfärssås med nötfärs och finkrossade tomater. Enkel att göra i stor sats och bli bättre av att stå.",
       "protein_g_per_serving": 42,
       "servings": 5,
       "instructions": [
-        "Skär högrev i 3–4 cm bitar, salta och peppra.",
-        "Bryn köttbitarna i omgångar i olja på hög värme.",
-        "Fräs lök och vitlök, tillsätt finkrossade tomater och buljong.",
-        "Lägg i köttet, rosmarin och lagerblad – låt puttra 2–2,5 h.",
-        "Tillsätt tärnad morot och potatis, koka 20 min till.",
-        "Smaka av med salt och peppar, servera med bröd."
+        "Finhacka lök och vitlök, fräs mjukt i olja i stor gryta.",
+        "Tillsätt nötfärsen, bryn på hög värme tills genomstekt.",
+        "Häll i finkrossade tomater, pastasås och kryddor.",
+        "Låt puttra på låg värme i 25 minuter, rör om ibland.",
+        "Koka pasta enligt förpackning, servera med sås.",
+        "Dela upp i matlådor, förvara i kyl upp till 5 dagar."
       ],
       "ingredients": [
         {
-          "name": "Högrev",
+          "name": "Nötfärs",
           "amount": "1 kg",
           "store": "willys",
-          "price_sek": 159.0,
+          "price_sek": 78.9,
           "origin_flag": "⚠️ Ursprung okänt"
         },
         {
           "name": "Finkrossade tomater 4-pack",
-          "amount": "1 förpackning (4 x ca 400 g)",
+          "amount": "1 förpackning",
           "store": "willys",
           "price_sek": 46.9,
-          "origin_flag": null
-        },
-        {
-          "name": "Lök",
-          "amount": "2 st",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Vitlök",
-          "amount": "4 klyftor",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Morötter",
-          "amount": "3 st",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Potatis",
-          "amount": "600 g",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Nötbuljong",
-          "amount": "5 dl",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Rosmarin, lagerblad",
-          "amount": "efter smak",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Olja, salt, peppar",
-          "amount": "efter smak",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        }
-      ]
-    },
-    {
-      "name": "Pasta med kycklingbröst och tomatsås",
-      "description": "Snabb och proteinrik pastaret med saftiga kycklingbitar i en enkel tomatsås. Klassisk meal-prep-favorit som håller hela veckan.",
-      "protein_g_per_serving": 48,
-      "servings": 5,
-      "instructions": [
-        "Koka pasta enligt förpackning, spara 1 dl pastavatten.",
-        "Skär kycklingbröstfilé i bitar, krydda med salt, peppar och paprika.",
-        "Stek kycklingen i olja tills genomstekt, lägg åt sidan.",
-        "Fräs lök och vitlök i samma panna, tillsätt pastasås och pastavatten.",
-        "Blanda ner kyckling och pasta i såsen, rör om.",
-        "Toppa med riven ost och servera."
-      ],
-      "ingredients": [
-        {
-          "name": "Kycklingbröstfiléer",
-          "amount": "1 kg",
-          "store": "willys",
-          "price_sek": 97.9,
-          "origin_flag": "⚠️ Ursprung okänt"
-        },
-        {
-          "name": "Pasta",
-          "amount": "500 g",
-          "store": "willys",
-          "price_sek": 19.9,
           "origin_flag": null
         },
         {
@@ -122,15 +43,15 @@
           "origin_flag": null
         },
         {
-          "name": "Mozzarella",
-          "amount": "1 pkt",
-          "store": "willys",
-          "price_sek": 15.9,
+          "name": "Pasta",
+          "amount": "500 g",
+          "store": "pantry",
+          "price_sek": null,
           "origin_flag": null
         },
         {
           "name": "Lök",
-          "amount": "1 st",
+          "amount": "2 st",
           "store": "pantry",
           "price_sek": null,
           "origin_flag": null
@@ -143,15 +64,15 @@
           "origin_flag": null
         },
         {
-          "name": "Paprikapulver, salt, peppar",
-          "amount": "efter smak",
+          "name": "Olja",
+          "amount": "2 msk",
           "store": "pantry",
           "price_sek": null,
           "origin_flag": null
         },
         {
-          "name": "Olja",
-          "amount": "2 msk",
+          "name": "Salt, peppar, oregano",
+          "amount": "efter smak",
           "store": "pantry",
           "price_sek": null,
           "origin_flag": null
@@ -159,24 +80,119 @@
       ]
     },
     {
-      "name": "Ugnsrostade grytbitar av fläsk med kokosmjölk och ris",
-      "description": "Mör fläsk i krämig kokosmjölkssås med ingefära och vitlök serverad över ris. Enkel och smakfull rätt inspirerad av sydostasiatisk husmanskost.",
-      "protein_g_per_serving": 38,
-      "servings": 5,
+      "name": "Ugnsrostade revben med kålrot",
+      "description": "Saftiga fläskrevben som tillagas långsamt i ugnen med kryddor och serveras med ugnsrostad kålrot. Klassisk och mättande kombination.",
+      "protein_g_per_serving": 45,
+      "servings": 4,
       "instructions": [
-        "Bryn grytbitarna runtom i olja i en stor gryta.",
-        "Fräs lök, vitlök och ingefära tills mjukt och doftande.",
-        "Tillsätt kokosmjölk, soja och lite chili – rör om.",
-        "Låt puttra på låg värme 45–60 min tills köttet är mört.",
-        "Koka ris enligt förpackning.",
-        "Servera fläsket med sås över riset, garnera med persilja."
+        "Gnid in revbenen med salt, peppar, vitlökspulver och paprikapulver.",
+        "Lägg revbenen i ugnsform, täck med folie, in i 175°C ugn i 2 timmar.",
+        "Skala och tärna kålrot, blanda med olja, salt och timjan på plåt.",
+        "Rosta kålrot i ugnen sista 45 minuterna utan folie.",
+        "Ta bort folie från revbenen sista 20 min för att få färg.",
+        "Dela upp i matlådor, häll över skyn från formen."
       ],
       "ingredients": [
         {
-          "name": "Grytbitar av fläsk",
+          "name": "Revben",
           "amount": "1 kg",
           "store": "willys",
-          "price_sek": 79.9,
+          "price_sek": 73.9,
+          "origin_flag": "⚠️ Ursprung okänt"
+        },
+        {
+          "name": "Kålrot, rotselleri delad",
+          "amount": "1 förpackning",
+          "store": "willys",
+          "price_sek": 29.9,
+          "origin_flag": null
+        },
+        {
+          "name": "Olja",
+          "amount": "3 msk",
+          "store": "pantry",
+          "price_sek": null,
+          "origin_flag": null
+        },
+        {
+          "name": "Salt, peppar, paprikapulver, vitlökspulver, timjan",
+          "amount": "efter smak",
+          "store": "pantry",
+          "price_sek": null,
+          "origin_flag": null
+        }
+      ]
+    },
+    {
+      "name": "Stekfläsk med ägg och havregryn",
+      "description": "Proteinrik frukost- eller lunch-rätt med stekt fläsk och ägg. Havregryn som sidorätt ger långsamma kolhydrater och extra kalorier för bulken.",
+      "protein_g_per_serving": 38,
+      "servings": 5,
+      "instructions": [
+        "Stek stekfläskskivorna på medelhög värme tills knapriga, lägg åt sidan.",
+        "Vispa ägg med en nypa salt i bunke.",
+        "Stek äggen som tjocka pannkakor eller rör ihop som scrambled eggs.",
+        "Koka havregryn enligt förpackning, tillsätt ekologisk mjölk.",
+        "Fördela fläsk, ägg och havregryn i matlådor.",
+        "Förvara fläsk och ägg separat från havregryn i kyl."
+      ],
+      "ingredients": [
+        {
+          "name": "Skivat stekfläsk",
+          "amount": "1 förpackning",
+          "store": "willys",
+          "price_sek": 35.9,
+          "origin_flag": "⚠️ Ursprung okänt"
+        },
+        {
+          "name": "Ägg 10-pack",
+          "amount": "1 förpackning",
+          "store": "willys",
+          "price_sek": 29.9,
+          "origin_flag": null
+        },
+        {
+          "name": "Ekologisk mjölk",
+          "amount": "1 liter",
+          "store": "willys",
+          "price_sek": 19.9,
+          "origin_flag": null
+        },
+        {
+          "name": "Ekologiska havregryn",
+          "amount": "1 förpackning",
+          "store": "willys",
+          "price_sek": 15.9,
+          "origin_flag": null
+        },
+        {
+          "name": "Salt, peppar",
+          "amount": "efter smak",
+          "store": "pantry",
+          "price_sek": null,
+          "origin_flag": null
+        }
+      ]
+    },
+    {
+      "name": "Kycklingbröst med kokosmjölk och ris",
+      "description": "Saftig kycklingfilé tillagad i kokosmjölk med kryddor – en enkel currya-inspirerad rätt som meal-prepas perfekt och passar utmärkt med ris.",
+      "protein_g_per_serving": 48,
+      "servings": 5,
+      "instructions": [
+        "Skär kycklingfilén i bitar, krydda med salt, peppar, curry och spiskummin.",
+        "Bryn kycklingen i olja i stor stekpanna eller gryta.",
+        "Finhacka lök och vitlök, fräs med kycklingen i 2 minuter.",
+        "Häll i kokosmjölk, låt sjuda på låg värme i 15 minuter.",
+        "Koka ris enligt förpackning.",
+        "Fördela kyckling med sås och ris i matlådor."
+      ],
+      "ingredients": [
+        {
+          "name": "Färsk kycklingbröstfilé",
+          "amount": "1 kg",
+          "store": "willys",
+          "price_sek": 125.0,
           "origin_flag": "⚠️ Ursprung okänt"
         },
         {
@@ -195,35 +211,14 @@
         },
         {
           "name": "Lök",
-          "amount": "2 st",
+          "amount": "1 st",
           "store": "pantry",
           "price_sek": null,
           "origin_flag": null
         },
         {
           "name": "Vitlök",
-          "amount": "4 klyftor",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Ingefära",
-          "amount": "1 tsk riven",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Soja",
-          "amount": "2 msk",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Chili, salt, peppar",
-          "amount": "efter smak",
+          "amount": "3 klyftor",
           "store": "pantry",
           "price_sek": null,
           "origin_flag": null
@@ -234,61 +229,10 @@
           "store": "pantry",
           "price_sek": null,
           "origin_flag": null
-        }
-      ]
-    },
-    {
-      "name": "Ägglåda med julskinka och salladsost",
-      "description": "Proteinrik ugnsäggröra i julstämning med kokt julskinka, ägg och salladsost. Enkel att meal-prepa och passar som frukost eller lunch hela veckan.",
-      "protein_g_per_serving": 35,
-      "servings": 4,
-      "instructions": [
-        "Sätt ugnen på 175 °C.",
-        "Vispa 10 ägg med mjölk, salt och peppar i en stor skål.",
-        "Smörj en ugnsform, häll i äggsmeten.",
-        "Fördela tärnad julskinka och smulad salladsost över toppen.",
-        "Grädda 25–30 min tills ägget stelnat i mitten.",
-        "Låt svalna, skär i portioner och förvara i kyl."
-      ],
-      "ingredients": [
-        {
-          "name": "Ägg 10-pack",
-          "amount": "1 förpackning",
-          "store": "willys",
-          "price_sek": 37.9,
-          "origin_flag": null
         },
         {
-          "name": "Kokt julskinka",
-          "amount": "400 g",
-          "store": "willys",
-          "price_sek": 64.9,
-          "origin_flag": "⚠️ Ursprung okänt"
-        },
-        {
-          "name": "Salladsost",
-          "amount": "2 förpackningar",
-          "store": "willys",
-          "price_sek": 25.8,
-          "origin_flag": null
-        },
-        {
-          "name": "Mjölk",
-          "amount": "1 dl",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Salt, peppar",
+          "name": "Salt, peppar, curry, spiskummin",
           "amount": "efter smak",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Smör eller olja",
-          "amount": "till formen",
           "store": "pantry",
           "price_sek": null,
           "origin_flag": null
@@ -299,10 +243,10 @@
   "shopping_list": {
     "offer_items": [
       {
-        "name": "Högrev",
+        "name": "Nötfärs",
         "amount": "1 kg",
         "store": "willys",
-        "price_sek": 159.0,
+        "price_sek": 78.9,
         "checked": false
       },
       {
@@ -313,20 +257,6 @@
         "checked": false
       },
       {
-        "name": "Kycklingbröstfiléer",
-        "amount": "1 kg",
-        "store": "willys",
-        "price_sek": 97.9,
-        "checked": false
-      },
-      {
-        "name": "Pasta",
-        "amount": "500 g",
-        "store": "willys",
-        "price_sek": 19.9,
-        "checked": false
-      },
-      {
         "name": "Pastasås",
         "amount": "1 burk",
         "store": "willys",
@@ -334,17 +264,52 @@
         "checked": false
       },
       {
-        "name": "Mozzarella",
-        "amount": "1 pkt",
+        "name": "Revben",
+        "amount": "1 kg",
+        "store": "willys",
+        "price_sek": 73.9,
+        "checked": false
+      },
+      {
+        "name": "Kålrot, rotselleri delad",
+        "amount": "1 förpackning",
+        "store": "willys",
+        "price_sek": 29.9,
+        "checked": false
+      },
+      {
+        "name": "Skivat stekfläsk",
+        "amount": "1 förpackning",
+        "store": "willys",
+        "price_sek": 35.9,
+        "checked": false
+      },
+      {
+        "name": "Ägg 10-pack",
+        "amount": "1 förpackning",
+        "store": "willys",
+        "price_sek": 29.9,
+        "checked": false
+      },
+      {
+        "name": "Ekologisk mjölk",
+        "amount": "1 liter",
+        "store": "willys",
+        "price_sek": 19.9,
+        "checked": false
+      },
+      {
+        "name": "Ekologiska havregryn",
+        "amount": "1 förpackning",
         "store": "willys",
         "price_sek": 15.9,
         "checked": false
       },
       {
-        "name": "Grytbitar av fläsk",
+        "name": "Färsk kycklingbröstfilé",
         "amount": "1 kg",
         "store": "willys",
-        "price_sek": 79.9,
+        "price_sek": 125.0,
         "checked": false
       },
       {
@@ -353,78 +318,12 @@
         "store": "willys",
         "price_sek": 31.0,
         "checked": false
-      },
-      {
-        "name": "Ägg 10-pack",
-        "amount": "1 förpackning",
-        "store": "willys",
-        "price_sek": 37.9,
-        "checked": false
-      },
-      {
-        "name": "Kokt julskinka",
-        "amount": "400 g",
-        "store": "willys",
-        "price_sek": 64.9,
-        "checked": false
-      },
-      {
-        "name": "Salladsost",
-        "amount": "2 förpackningar",
-        "store": "willys",
-        "price_sek": 25.8,
-        "checked": false
       }
     ],
     "pantry_items": [
       {
-        "name": "Lök",
-        "amount": "5 st",
-        "checked": false
-      },
-      {
-        "name": "Vitlök",
-        "amount": "1 huvud",
-        "checked": false
-      },
-      {
-        "name": "Morötter",
-        "amount": "3 st",
-        "checked": false
-      },
-      {
-        "name": "Potatis",
-        "amount": "600 g",
-        "checked": false
-      },
-      {
-        "name": "Nötbuljong",
-        "amount": "5 dl",
-        "checked": false
-      },
-      {
-        "name": "Rosmarin, lagerblad",
-        "amount": "efter smak",
-        "checked": false
-      },
-      {
-        "name": "Paprikapulver",
-        "amount": "1 msk",
-        "checked": false
-      },
-      {
-        "name": "Ingefära",
-        "amount": "1 bit / 1 tsk riven",
-        "checked": false
-      },
-      {
-        "name": "Soja",
-        "amount": "2 msk",
-        "checked": false
-      },
-      {
-        "name": "Chili",
-        "amount": "efter smak",
+        "name": "Pasta",
+        "amount": "500 g",
         "checked": false
       },
       {
@@ -433,28 +332,63 @@
         "checked": false
       },
       {
-        "name": "Mjölk",
-        "amount": "1 dl",
+        "name": "Lök",
+        "amount": "3 st",
         "checked": false
       },
       {
-        "name": "Olja",
-        "amount": "1 dl",
+        "name": "Vitlök",
+        "amount": "1 huvud",
         "checked": false
       },
       {
-        "name": "Salt och peppar",
-        "amount": "efter smak",
+        "name": "Olja (raps eller solros)",
+        "amount": "1 flaska",
         "checked": false
       },
       {
-        "name": "Smör eller olja till ugnsform",
-        "amount": "lite",
+        "name": "Salt",
+        "amount": "efter behov",
+        "checked": false
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": "efter behov",
+        "checked": false
+      },
+      {
+        "name": "Paprikapulver",
+        "amount": "efter behov",
+        "checked": false
+      },
+      {
+        "name": "Vitlökspulver",
+        "amount": "efter behov",
+        "checked": false
+      },
+      {
+        "name": "Timjan",
+        "amount": "efter behov",
+        "checked": false
+      },
+      {
+        "name": "Oregano",
+        "amount": "efter behov",
+        "checked": false
+      },
+      {
+        "name": "Curry",
+        "amount": "efter behov",
+        "checked": false
+      },
+      {
+        "name": "Spiskummin",
+        "amount": "efter behov",
         "checked": false
       }
     ]
   },
-  "total_cost_sek": 599.0,
-  "estimated_protein_g_week": 1295,
-  "notes": "⚠️ Ursprungsvarning: Högrev, Kycklingbröstfiléer, Grytbitar av fläsk och Kokt julskinka saknar ursprungsangivelse i erbjudandelistan. Krav på svenskt ursprung för nöt, fläsk och kyckling kan inte bekräftas – kontrollera förpackningsetikett i butik. Alternativa säkra proteinkällor om ursprung ej kan bekräftas: ägg (redan i matsedeln), kvarg, linser, bönor. Kokosmjölk prissatt som 2 × 15,50 kr = 31,00 kr. Salladsost prissatt som 2 × 12,90 kr = 25,80 kr."
+  "total_cost_sek": 507.1,
+  "estimated_protein_g_week": 865,
+  "notes": "⚠️ Ursprungsvarning: Nötfärs, Revben, Skivat stekfläsk och Färsk kycklingbröstfilé saknar ursprungsangivelse i butikens erbjudandedata. Enligt köttkravet måste nöt, fläsk och kyckling vara av svenskt ursprung – kontrollera förpackningens märkning i butik. Om ursprung ej kan bekräftas, ersätt med säkra proteinkällor som ägg (redan inkluderade), kvarg, linser eller kikärtor. Kokosmjölkspriset är beräknat som 2 × 15,50 kr = 31,00 kr. Veckan är julinspirerad men målinriktad på bulk – revbenen och stekfläsket passar säsongen utan att tumma på proteinmålet."
 }
