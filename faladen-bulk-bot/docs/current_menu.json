@@ -1,5 +1,5 @@
 {
-  "week": "2026-12-15",
+  "week": "2026-12-21",
   "strategy": {
     "primary_store": "willys",
     "split": false,
@@ -8,45 +8,161 @@
   },
   "meals": [
     {
-      "name": "Köttfärssås med pasta",
-      "description": "Klassisk bolognese-inspirerad köttfärssås med nötfärs och finkrossade tomater. Enkel att göra i stor sats och bli bättre av att stå.",
-      "protein_g_per_serving": 42,
+      "name": "Köttbullsgryta med potatismos",
+      "description": "Klassisk svensk husmanskost i stor sats. Köttbullar i krämig gräddsås med potatismos – perfekt för meal-prep.",
+      "protein_g_per_serving": 38,
       "servings": 5,
       "instructions": [
-        "Finhacka lök och vitlök, fräs mjukt i olja i stor gryta.",
-        "Tillsätt nötfärsen, bryn på hög värme tills genomstekt.",
-        "Häll i finkrossade tomater, pastasås och kryddor.",
-        "Låt puttra på låg värme i 25 minuter, rör om ibland.",
-        "Koka pasta enligt förpackning, servera med sås.",
-        "Dela upp i matlådor, förvara i kyl upp till 5 dagar."
+        "Koka potatis (1,5 kg) mjuk, mosa med smör och mjölk till mos.",
+        "Bryn köttbullarna i omgångar i stekpanna tills gyllenbruna.",
+        "Stek lök i samma panna, pudra över 2 msk mjöl och rör om.",
+        "Häll i 5 dl mjölk och 2 dl vatten, koka upp till sås.",
+        "Lägg tillbaka köttbullarna i såsen, sjud 10 min på låg värme.",
+        "Servera köttbullar och sås över potatismoset."
       ],
       "ingredients": [
         {
-          "name": "Nötfärs",
-          "amount": "1 kg",
+          "name": "Köttbullar",
+          "amount": "1 förp (~800g)",
           "store": "willys",
-          "price_sek": 78.9,
+          "price_sek": 59.9,
           "origin_flag": "⚠️ Ursprung okänt"
         },
         {
-          "name": "Finkrossade tomater 4-pack",
-          "amount": "1 förpackning",
+          "name": "Fast, mjölig potatis 2kg",
+          "amount": "1 nät (2 kg)",
           "store": "willys",
-          "price_sek": 46.9,
+          "price_sek": 27.9,
           "origin_flag": null
         },
         {
-          "name": "Pastasås",
+          "name": "Lök",
+          "amount": "2 st",
+          "store": "pantry",
+          "price_sek": null,
+          "origin_flag": null
+        },
+        {
+          "name": "Mjöl",
+          "amount": "2 msk",
+          "store": "pantry",
+          "price_sek": null,
+          "origin_flag": null
+        },
+        {
+          "name": "Mjölk",
+          "amount": "5 dl",
+          "store": "pantry",
+          "price_sek": null,
+          "origin_flag": null
+        },
+        {
+          "name": "Smör",
+          "amount": "50 g",
+          "store": "pantry",
+          "price_sek": null,
+          "origin_flag": null
+        },
+        {
+          "name": "Salt, svartpeppar",
+          "amount": "efter smak",
+          "store": "pantry",
+          "price_sek": null,
+          "origin_flag": null
+        }
+      ]
+    },
+    {
+      "name": "Ugnsrostade karréspjäll med vitlökspotatisklyftor",
+      "description": "Saftiga fläskspjäll marinerade med dijonsenap och kryddor, ugnsbakade med krispiga potatisklyftor. Enkelt och mäktigt.",
+      "protein_g_per_serving": 42,
+      "servings": 4,
+      "instructions": [
+        "Sätt ugnen på 200°C. Dela potatisen (500g) i klyftor, ringla olja och salta.",
+        "Blanda dijonsenap, vitlök, olivolja, salt och peppar till marinad.",
+        "Pensla karréspjällen rikligt med marinaden.",
+        "Lägg spjäll och potatisklyftor på plåt med bakplåtspapper.",
+        "Ugnsrosta 45–50 min tills spjällen är gyllenbruna och genomstekta.",
+        "Vila köttet 5 min, dela upp i portioner och förvara i matlådor."
+      ],
+      "ingredients": [
+        {
+          "name": "Karréspjäll",
+          "amount": "1 förp (~800g)",
+          "store": "willys",
+          "price_sek": 85.9,
+          "origin_flag": "⚠️ Ursprung okänt"
+        },
+        {
+          "name": "Dijonsenap",
           "amount": "1 burk",
           "store": "willys",
-          "price_sek": 19.9,
+          "price_sek": 24.9,
           "origin_flag": null
         },
         {
-          "name": "Pasta",
+          "name": "Potatis (kvar från 2kg-nätet)",
           "amount": "500 g",
           "store": "pantry",
           "price_sek": null,
+          "origin_flag": null
+        },
+        {
+          "name": "Vitlök",
+          "amount": "4 klyftor",
+          "store": "pantry",
+          "price_sek": null,
+          "origin_flag": null
+        },
+        {
+          "name": "Olivolja",
+          "amount": "3 msk",
+          "store": "pantry",
+          "price_sek": null,
+          "origin_flag": null
+        },
+        {
+          "name": "Salt, peppar, paprikapulver",
+          "amount": "efter smak",
+          "store": "pantry",
+          "price_sek": null,
+          "origin_flag": null
+        }
+      ]
+    },
+    {
+      "name": "Blandfärsbiffar med kikärtssallad och tomatsås",
+      "description": "Saftiga biffar av ekologisk blandfärs serverade med varma kikärtor i tomatsås – proteinrik och välbalanserad rätt.",
+      "protein_g_per_serving": 44,
+      "servings": 5,
+      "instructions": [
+        "Blanda blandfärsen med ägg, salt, peppar och lite lök – forma till 10 biffar.",
+        "Stek biffarna i het stekpanna, 3–4 min per sida tills genomstekta.",
+        "Fräs finhackad lök och vitlök i olja i en kastrull.",
+        "Häll i krossade tomater och kikärtor, krydda med spiskummin och salt.",
+        "Sjud såsen 10 min på medelvärme tills den tjocknat något.",
+        "Dela upp biffar och kikärtssås i 5 matlådor."
+      ],
+      "ingredients": [
+        {
+          "name": "Ekologisk blandfärs",
+          "amount": "1 förp (~500g)",
+          "store": "willys",
+          "price_sek": 69.9,
+          "origin_flag": "⚠️ Ursprung okänt"
+        },
+        {
+          "name": "Ekologiska kikärtor",
+          "amount": "2 burkar",
+          "store": "willys",
+          "price_sek": 23.8,
+          "origin_flag": null
+        },
+        {
+          "name": "Finkrossade tomater 4-pack",
+          "amount": "1 förp (används 2 burkar)",
+          "store": "willys",
+          "price_sek": 46.9,
           "origin_flag": null
         },
         {
@@ -64,174 +180,79 @@
           "origin_flag": null
         },
         {
-          "name": "Olja",
-          "amount": "2 msk",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Salt, peppar, oregano",
-          "amount": "efter smak",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        }
-      ]
-    },
-    {
-      "name": "Ugnsrostade revben med kålrot",
-      "description": "Saftiga fläskrevben som tillagas långsamt i ugnen med kryddor och serveras med ugnsrostad kålrot. Klassisk och mättande kombination.",
-      "protein_g_per_serving": 45,
-      "servings": 4,
-      "instructions": [
-        "Gnid in revbenen med salt, peppar, vitlökspulver och paprikapulver.",
-        "Lägg revbenen i ugnsform, täck med folie, in i 175°C ugn i 2 timmar.",
-        "Skala och tärna kålrot, blanda med olja, salt och timjan på plåt.",
-        "Rosta kålrot i ugnen sista 45 minuterna utan folie.",
-        "Ta bort folie från revbenen sista 20 min för att få färg.",
-        "Dela upp i matlådor, häll över skyn från formen."
-      ],
-      "ingredients": [
-        {
-          "name": "Revben",
-          "amount": "1 kg",
-          "store": "willys",
-          "price_sek": 73.9,
-          "origin_flag": "⚠️ Ursprung okänt"
-        },
-        {
-          "name": "Kålrot, rotselleri delad",
-          "amount": "1 förpackning",
-          "store": "willys",
-          "price_sek": 29.9,
-          "origin_flag": null
-        },
-        {
-          "name": "Olja",
-          "amount": "3 msk",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Salt, peppar, paprikapulver, vitlökspulver, timjan",
-          "amount": "efter smak",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        }
-      ]
-    },
-    {
-      "name": "Stekfläsk med ägg och havregryn",
-      "description": "Proteinrik frukost- eller lunch-rätt med stekt fläsk och ägg. Havregryn som sidorätt ger långsamma kolhydrater och extra kalorier för bulken.",
-      "protein_g_per_serving": 38,
-      "servings": 5,
-      "instructions": [
-        "Stek stekfläskskivorna på medelhög värme tills knapriga, lägg åt sidan.",
-        "Vispa ägg med en nypa salt i bunke.",
-        "Stek äggen som tjocka pannkakor eller rör ihop som scrambled eggs.",
-        "Koka havregryn enligt förpackning, tillsätt ekologisk mjölk.",
-        "Fördela fläsk, ägg och havregryn i matlådor.",
-        "Förvara fläsk och ägg separat från havregryn i kyl."
-      ],
-      "ingredients": [
-        {
-          "name": "Skivat stekfläsk",
-          "amount": "1 förpackning",
-          "store": "willys",
-          "price_sek": 35.9,
-          "origin_flag": "⚠️ Ursprung okänt"
-        },
-        {
-          "name": "Ägg 10-pack",
-          "amount": "1 förpackning",
-          "store": "willys",
-          "price_sek": 29.9,
-          "origin_flag": null
-        },
-        {
-          "name": "Ekologisk mjölk",
-          "amount": "1 liter",
-          "store": "willys",
-          "price_sek": 19.9,
-          "origin_flag": null
-        },
-        {
-          "name": "Ekologiska havregryn",
-          "amount": "1 förpackning",
-          "store": "willys",
-          "price_sek": 15.9,
-          "origin_flag": null
-        },
-        {
-          "name": "Salt, peppar",
-          "amount": "efter smak",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        }
-      ]
-    },
-    {
-      "name": "Kycklingbröst med kokosmjölk och ris",
-      "description": "Saftig kycklingfilé tillagad i kokosmjölk med kryddor – en enkel currya-inspirerad rätt som meal-prepas perfekt och passar utmärkt med ris.",
-      "protein_g_per_serving": 48,
-      "servings": 5,
-      "instructions": [
-        "Skär kycklingfilén i bitar, krydda med salt, peppar, curry och spiskummin.",
-        "Bryn kycklingen i olja i stor stekpanna eller gryta.",
-        "Finhacka lök och vitlök, fräs med kycklingen i 2 minuter.",
-        "Häll i kokosmjölk, låt sjuda på låg värme i 15 minuter.",
-        "Koka ris enligt förpackning.",
-        "Fördela kyckling med sås och ris i matlådor."
-      ],
-      "ingredients": [
-        {
-          "name": "Färsk kycklingbröstfilé",
-          "amount": "1 kg",
-          "store": "willys",
-          "price_sek": 125.0,
-          "origin_flag": "⚠️ Ursprung okänt"
-        },
-        {
-          "name": "Kokosmjölk",
-          "amount": "2 burkar",
-          "store": "willys",
-          "price_sek": 31.0,
-          "origin_flag": null
-        },
-        {
-          "name": "Ris",
-          "amount": "500 g",
-          "store": "pantry",
-          "price_sek": null,
-          "origin_flag": null
-        },
-        {
-          "name": "Lök",
+          "name": "Ägg",
           "amount": "1 st",
           "store": "pantry",
           "price_sek": null,
           "origin_flag": null
         },
         {
-          "name": "Vitlök",
-          "amount": "3 klyftor",
+          "name": "Spiskummin, salt, peppar",
+          "amount": "efter smak",
           "store": "pantry",
           "price_sek": null,
           "origin_flag": null
         },
         {
-          "name": "Olja",
+          "name": "Matolja",
           "amount": "2 msk",
           "store": "pantry",
           "price_sek": null,
           "origin_flag": null
+        }
+      ]
+    },
+    {
+      "name": "Pulled pork-wraps med turkisk yoghurt och rödkål",
+      "description": "Mör pulled pork i tunnbröd med krämig turkisk yoghurt och fräsch rödkål – snabb och proteinrik rätt.",
+      "protein_g_per_serving": 36,
+      "servings": 4,
+      "instructions": [
+        "Värm pulled pork i kastrull på låg värme, smaka av med salt och peppar.",
+        "Strimla rödkålen fint, blanda med lite salt och låt dra 5 min.",
+        "Pressa ur vätskan från rödkålen, blanda med en skvätt vinäger och peppar.",
+        "Värm tunnbröden kort i torr stekpanna eller mikro.",
+        "Lägg upp pulled pork, rödkål och en klick turkisk yoghurt i varje bröd.",
+        "Rulla ihop tätt, dela på mitten och förvara i matlådor."
+      ],
+      "ingredients": [
+        {
+          "name": "Pulled pork",
+          "amount": "1 förp (~500g)",
+          "store": "willys",
+          "price_sek": 49.9,
+          "origin_flag": "⚠️ Ursprung okänt"
         },
         {
-          "name": "Salt, peppar, curry, spiskummin",
+          "name": "Tunnbröd",
+          "amount": "1 förp",
+          "store": "willys",
+          "price_sek": 23.9,
+          "origin_flag": null
+        },
+        {
+          "name": "Turkisk yoghurt",
+          "amount": "1 burk (500g)",
+          "store": "willys",
+          "price_sek": 29.9,
+          "origin_flag": null
+        },
+        {
+          "name": "Rödkål",
+          "amount": "1 litet huvud (~500g)",
+          "store": "willys",
+          "price_sek": 19.9,
+          "origin_flag": null
+        },
+        {
+          "name": "Vinäger",
+          "amount": "1 msk",
+          "store": "pantry",
+          "price_sek": null,
+          "origin_flag": null
+        },
+        {
+          "name": "Salt, peppar",
           "amount": "efter smak",
           "store": "pantry",
           "price_sek": null,
@@ -243,97 +264,87 @@
   "shopping_list": {
     "offer_items": [
       {
-        "name": "Nötfärs",
-        "amount": "1 kg",
+        "name": "Köttbullar",
+        "amount": "1 förp (~800g)",
         "store": "willys",
-        "price_sek": 78.9,
+        "price_sek": 59.9,
+        "checked": false
+      },
+      {
+        "name": "Fast, mjölig potatis 2kg",
+        "amount": "1 nät",
+        "store": "willys",
+        "price_sek": 27.9,
+        "checked": false
+      },
+      {
+        "name": "Karréspjäll",
+        "amount": "1 förp (~800g)",
+        "store": "willys",
+        "price_sek": 85.9,
+        "checked": false
+      },
+      {
+        "name": "Dijonsenap",
+        "amount": "1 burk",
+        "store": "willys",
+        "price_sek": 24.9,
+        "checked": false
+      },
+      {
+        "name": "Ekologisk blandfärs",
+        "amount": "1 förp (~500g)",
+        "store": "willys",
+        "price_sek": 69.9,
+        "checked": false
+      },
+      {
+        "name": "Ekologiska kikärtor",
+        "amount": "2 burkar",
+        "store": "willys",
+        "price_sek": 23.8,
         "checked": false
       },
       {
         "name": "Finkrossade tomater 4-pack",
-        "amount": "1 förpackning",
+        "amount": "1 förp",
         "store": "willys",
         "price_sek": 46.9,
         "checked": false
       },
       {
-        "name": "Pastasås",
-        "amount": "1 burk",
+        "name": "Pulled pork",
+        "amount": "1 förp (~500g)",
         "store": "willys",
-        "price_sek": 19.9,
+        "price_sek": 49.9,
         "checked": false
       },
       {
-        "name": "Revben",
-        "amount": "1 kg",
+        "name": "Tunnbröd",
+        "amount": "1 förp",
         "store": "willys",
-        "price_sek": 73.9,
+        "price_sek": 23.9,
         "checked": false
       },
       {
-        "name": "Kålrot, rotselleri delad",
-        "amount": "1 förpackning",
+        "name": "Turkisk yoghurt",
+        "amount": "1 burk (500g)",
         "store": "willys",
         "price_sek": 29.9,
         "checked": false
       },
       {
-        "name": "Skivat stekfläsk",
-        "amount": "1 förpackning",
-        "store": "willys",
-        "price_sek": 35.9,
-        "checked": false
-      },
-      {
-        "name": "Ägg 10-pack",
-        "amount": "1 förpackning",
-        "store": "willys",
-        "price_sek": 29.9,
-        "checked": false
-      },
-      {
-        "name": "Ekologisk mjölk",
-        "amount": "1 liter",
+        "name": "Rödkål",
+        "amount": "1 st",
         "store": "willys",
         "price_sek": 19.9,
-        "checked": false
-      },
-      {
-        "name": "Ekologiska havregryn",
-        "amount": "1 förpackning",
-        "store": "willys",
-        "price_sek": 15.9,
-        "checked": false
-      },
-      {
-        "name": "Färsk kycklingbröstfilé",
-        "amount": "1 kg",
-        "store": "willys",
-        "price_sek": 125.0,
-        "checked": false
-      },
-      {
-        "name": "Kokosmjölk",
-        "amount": "2 burkar",
-        "store": "willys",
-        "price_sek": 31.0,
         "checked": false
       }
     ],
     "pantry_items": [
       {
-        "name": "Pasta",
-        "amount": "500 g",
-        "checked": false
-      },
-      {
-        "name": "Ris",
-        "amount": "500 g",
-        "checked": false
-      },
-      {
         "name": "Lök",
-        "amount": "3 st",
+        "amount": "4 st",
         "checked": false
       },
       {
@@ -342,53 +353,58 @@
         "checked": false
       },
       {
-        "name": "Olja (raps eller solros)",
-        "amount": "1 flaska",
+        "name": "Mjöl",
+        "amount": "3 msk",
+        "checked": false
+      },
+      {
+        "name": "Mjölk",
+        "amount": "5 dl",
+        "checked": false
+      },
+      {
+        "name": "Smör",
+        "amount": "50 g",
+        "checked": false
+      },
+      {
+        "name": "Ägg",
+        "amount": "1 st",
+        "checked": false
+      },
+      {
+        "name": "Matolja / olivolja",
+        "amount": "1 dl",
         "checked": false
       },
       {
         "name": "Salt",
-        "amount": "efter behov",
+        "amount": "efter smak",
         "checked": false
       },
       {
         "name": "Svartpeppar",
-        "amount": "efter behov",
+        "amount": "efter smak",
         "checked": false
       },
       {
         "name": "Paprikapulver",
-        "amount": "efter behov",
-        "checked": false
-      },
-      {
-        "name": "Vitlökspulver",
-        "amount": "efter behov",
-        "checked": false
-      },
-      {
-        "name": "Timjan",
-        "amount": "efter behov",
-        "checked": false
-      },
-      {
-        "name": "Oregano",
-        "amount": "efter behov",
-        "checked": false
-      },
-      {
-        "name": "Curry",
-        "amount": "efter behov",
+        "amount": "efter smak",
         "checked": false
       },
       {
         "name": "Spiskummin",
-        "amount": "efter behov",
+        "amount": "efter smak",
+        "checked": false
+      },
+      {
+        "name": "Vinäger",
+        "amount": "1 msk",
         "checked": false
       }
     ]
   },
-  "total_cost_sek": 507.1,
-  "estimated_protein_g_week": 865,
-  "notes": "⚠️ Ursprungsvarning: Nötfärs, Revben, Skivat stekfläsk och Färsk kycklingbröstfilé saknar ursprungsangivelse i butikens erbjudandedata. Enligt köttkravet måste nöt, fläsk och kyckling vara av svenskt ursprung – kontrollera förpackningens märkning i butik. Om ursprung ej kan bekräftas, ersätt med säkra proteinkällor som ägg (redan inkluderade), kvarg, linser eller kikärtor. Kokosmjölkspriset är beräknat som 2 × 15,50 kr = 31,00 kr. Veckan är julinspirerad men målinriktad på bulk – revbenen och stekfläsket passar säsongen utan att tumma på proteinmålet."
+  "total_cost_sek": 462.0,
+  "estimated_protein_g_week": 800,
+  "notes": "⚠️ Ursprungsvarning: Köttbullar, Karréspjäll, Ekologisk blandfärs och Pulled pork saknar ursprungsangivelse i butikens erbjudandedata. Kontrollera förpackningen i butik – välj varianter med 🇸🇪 svensk ursprungsmärkning. Om svenskt ursprung ej kan bekräftas för blandfärsen, byt ut mot fler kikärtor + extra ägg som proteinkälla. Rödkålsköpet delas på rätt 4 (wraps) och används färsk – håller hela veckan i kylskåp. Finkrossade tomater 4-pack ger 2 burkar till rätt 3 och 2 över till förrådet."
 }
